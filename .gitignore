@@ -1,0 +1,6 @@
+node_modules/
+remotion/out/
+__pycache__/
+# Stills from someone else's videos ("never upload or publish", see SKILL.md): local only, this repo is public
+.claude/skills/cartoon-3d-short/references/frames/
+.claude/skills/cartoon-3d-short/references/sheets/

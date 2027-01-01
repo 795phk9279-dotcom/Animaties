@@ -1,6 +1,6 @@
-# De Vasa: script v1
+# De Vasa: script v2 (Engels)
 
-Nederlands, 223 woorden, geschat 60-70 s bij 3,2-3,7 woorden per seconde. De schone voorleestekst staat in `voice.txt`.
+Engels, 234 woorden, geschat 63 s bij 3,7 woorden per seconde. De schone voorleestekst staat in `voice.txt`.
 
 ## Feiten en bronnen
 - 10 augustus 1628, eerste reis, ongeveer 1300 m; 64 kanonnen, ruim 700 beelden. Vasamuseum: https://www.vasamuseet.se/en/explore/short-facts-about-vasa
@@ -13,61 +13,61 @@ Onzeker of aangekleed: bronnen verschillen over de dag van de proef (dus niet ge
 ## Script en beeld
 
 **Hook**
-> Dit is een van de machtigste oorlogsschepen ter wereld, en het verliest van een windvlaag.
+> One of the most powerful warships in the world was defeated by a gust of wind.
 
 Beeld: Trots schip in volle zon; dan één vlaag die alle zeilen bol blaast. Witte flits.
 
 **Plaats en tijd**
-> Het is 1628, en in Stockholm kijkt de hele stad naar de eerste reis van de Vasa.
+> It's 1628, and all of Stockholm is watching the Vasa leave on her very first voyage.
 
 Beeld: Haven van Stockholm, kade vol mensen.
 
 **Trots**
-> De koning wilde een schip waar zijn vijanden van schrikken.
-> Dus kreeg ze twee dekken vol kanonnen, en ruim zevenhonderd houten beelden.
+> The king wanted a ship that would terrify his enemies.
+> So she got two decks full of cannons, and more than seven hundred wooden sculptures.
 
 Beeld: Koning wijst steeds hoger; er komt een tweede kanonnendek bij, en dan nog een lading beelden.
 
 **Actie 1**
-> De zeilen gaan omhoog, de kanonnen knallen, en iedereen op de kade juicht.
+> The sails go up, the cannons fire a salute, and the whole waterfront cheers.
 
 Beeld: Zeilen omhoog, saluutschoten, rook.
 
 **Actie 2**
-> Dan komt er wat wind. Het schip helt over, kreunt, en komt langzaam weer overeind.
-> Niemand juicht nu nog.
+> Then a little wind arrives. The ship leans over, groans, and slowly comes back up.
+> Nobody is cheering now.
 
 Beeld: Schip helt en komt terug. Hoeden halverwege het juichen stil in de lucht.
 
 **De klap**
-> De volgende vlaag is sterker. De Vasa kantelt, het water stroomt door de open geschutspoorten, en ze zinkt, na iets meer dan een kilometer.
+> The next gust is stronger. The Vasa tips, water pours in through the open gunports, and down she goes, less than a mile from where she started.
 
 Beeld: Camera kantelt mee, water door de poorten, alleen masttoppen boven water.
 
 **Droge dubbele**
-> Gelukkig was het schip vooraf getest.
-> Helaas was het voor die test gezakt.
+> Luckily, the ship had been tested before she sailed.
+> Unluckily, she had failed.
 
 Beeld: Man vinkt 'getest' aan. Zelfde beeld, zelfde man, nu beschaamd.
 
 **Terugblik**
-> Dertig mannen renden van de ene kant naar de andere, en het schip slingerde zo hard dat de admiraal ze snel liet stoppen.
+> Thirty men ran from one side of the deck to the other, and she rocked so badly that the admiral told them to stop.
 
 Beeld: Rij mannen rent heen en weer, admiraal klampt zich vast.
 
 **Uitleg**
-> Ooit rechtop gaan staan in een kano? Zittend gaat het prima. Maar hoe hoger je gewicht, hoe makkelijker je omslaat.
-> De Vasa was een kano die rechtop stond, met kanonnen in haar armen.
+> Ever stood up in a canoe? Sitting down, you're fine. But the higher your weight goes, the easier you tip over.
+> The Vasa was a canoe standing up, with its arms full of cannons.
 
 Beeld: Kano: figuur zit, staat op, plons. Daarna hetzelfde silhouet als de Vasa.
 
 **Gevolg**
-> Ongeveer dertig mensen kwamen om. Er volgde een streng onderzoek, maar de koning had de maten zelf goedgekeurd.
-> Dus kreeg niemand straf. Iedereen die was verhoord, kreeg later zelfs promotie.
+> About thirty people died, and there was a serious investigation. But the king had approved the measurements himself.
+> So nobody was punished. In fact, everyone they questioned was later promoted.
 
 Beeld: Rustig beeld, geen grap bij de doden. Daarna verhoor: alle vingers wijzen, tot de maten van de koning op tafel komen.
 
 **Slot**
-> En de Vasa? Die staat nu in haar eigen museum, waar het nooit waait.
+> And the Vasa? Today she has her own museum, indoors, where there is never any wind.
 
 Beeld: Schip in de museumhal. Een bezoeker niest; iedereen kijkt geschrokken om.

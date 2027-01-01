@@ -540,12 +540,12 @@ export class World {
   }
 }
 
-const WATER_DECL = `#include <common>
+export const WATER_DECL = `#include <common>
 varying vec3 vWP;
 uniform vec3 wNearC, wMidC, wFarC, wCrest, wTrough, wGlint, wShade;
 uniform sampler2D wNearTex, wFarTex;
 uniform float wTime;`;
-const WATER_COL = `
+export const WATER_COL = `
   vec3 wV = vWP - cameraPosition;
   float wd = length(wV);
   float wDep = asin(clamp(-wV.y / wd, 0.0, 1.0));       // depression angle of the view ray

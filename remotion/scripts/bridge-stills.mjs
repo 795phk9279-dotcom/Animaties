@@ -10,13 +10,15 @@ import path from "node:path";
 const [prefix, frames, scale = "0.5"] = process.argv.slice(2);
 // REMOTION_BROWSER = path to a Chrome / headless shell; REMOTION_GL = angle (GPU) or swangle (CPU only)
 const browserExecutable = process.env.REMOTION_BROWSER || null;
+// COMP = composition id; DPR=0.5 renders a 540x960 buffer (fast on a CPU)
+const inputProps = process.env.DPR ? { post: { dpr: Number(process.env.DPR) } } : {};
 const chromiumOptions = { gl: process.env.REMOTION_GL || "angle" };
 const serveUrl = await bundle({ entryPoint: path.resolve(process.env.BRIDGE_ENTRY || "src/index.ts"), publicDir: path.resolve("public") });
-const composition = await selectComposition({ serveUrl, id: "BridgeShort", browserExecutable, chromiumOptions });
+const composition = await selectComposition({ serveUrl, id: process.env.COMP || "BridgeShort", inputProps, browserExecutable, chromiumOptions });
 const onBrowserLog = (l) => { if (l.type === "error" || l.type === "warning") console.log(`[${l.type}]`, l.text.slice(0, 300)); };
 for (const f of frames.split(",").map(Number)) {
   const t0 = Date.now();
-  await renderStill({ composition, serveUrl, frame: f, output: `${prefix}${f}.jpg`, imageFormat: "jpeg", jpegQuality: 88, scale: Number(scale),
+  await renderStill({ composition, serveUrl, inputProps, frame: f, output: `${prefix}${f}.jpg`, imageFormat: "jpeg", jpegQuality: 88, scale: Number(scale),
     browserExecutable, chromiumOptions, timeoutInMilliseconds: 180000, onBrowserLog });
   console.log("still", f, ((Date.now() - t0) / 1000).toFixed(1) + "s");
 }

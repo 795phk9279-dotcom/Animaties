@@ -75,7 +75,7 @@ const C = (pos: V3, look: V3, fov: number, roll = 0): Cam => ({ pos, look, fov, 
 const FOLLOW = new Set([5, 7, 9, 10, 11]);
 
 export const SHOTS: Shot[] = [
-  { id: 1, from: "One of the most", light: "day", size: "wide, low", dof: 0, cam: [C([-52, 3, -82], [-1, 21, -5], 45), C([-42, 2.5, -72], [-1, 20, -6], 47, -4)],
+  { id: 1, from: "One of the most", light: "day", size: "wide, low", dof: 0, cam: [C([-60, 3, -96], [-1, 21, -10], 46), C([-52, 2.5, -86], [-1, 20, -11], 47, -4)],
     picture: "De Vasa vaart trots op de lens af. Op 'gust' slaan de zeilen bol en helt ze over. Witte flits.", sound: "trotse fanfare, windstoot, fanfare valt stil" },
   { id: 2, from: "It's 1628", light: "day", size: "aerial", dof: 0, cam: [C([-15, 42, -105], [-52, 8, -5], 46), C([-20, 30, -85], [-50, 9, 0], 42)],
     picture: "Stockholm van boven: daken, kade vol mensen, de Vasa aan de kade.", sound: "meeuwen, geroezemoes, mars begint" },
@@ -87,7 +87,7 @@ export const SHOTS: Shot[] = [
     picture: "Zeilen ontrollen naar boven. Op 'fire' saluutschoten met rookwolken langs de bakboordzijde.", sound: "zeildoek, drie kanonschoten" },
   { id: 6, from: "and the whole waterfront", light: "day", size: "medium, crowd", dof: 11, cam: [C([-44, 4.3, 4], [-53, 3.4, 12], 44), C([-45, 4.1, 5], [-53, 3.4, 12], 41)],
     picture: "De kade juicht, hoeden vliegen omhoog.", sound: "gejuich op het hoogtepunt" },
-  { id: 7, from: "Then a little wind", light: "day", size: "wide, 3/4", dof: 0, xfade: 0, cam: [C([-50, 8, -76], [-1, 19, -5], 45), C([-44, 7, -69], [-2, 18, -5], 47, -4)],
+  { id: 7, from: "Then a little wind", light: "day", size: "wide, 3/4", dof: 0, xfade: 0, cam: [C([-58, 8, -92], [-1, 20, -10], 46), C([-52, 7, -84], [-2, 19, -10], 47, -4)],
     picture: "Ze helt naar bakboord, hangt even, en komt traag weer rechtop.", sound: "muziek wankelt, diep houtgekraak" },
   { id: 8, from: "Nobody is cheering", light: "day", size: "medium, crowd", dof: 13, cam: [C([-45, 4.1, 5], [-53, 3.4, 12], 41), C([-46.2, 4, 6], [-53, 3.4, 12], 37)],
     picture: "Zelfde kader als shot 6. Iedereen staat stil met de armen nog omhoog. Een hoed valt neer.", sound: "stilte, een plofje van de hoed" },
@@ -117,7 +117,7 @@ export const SHOTS: Shot[] = [
     picture: "Verhoor: drie mannen achter een tafel wijzen naar elkaar. Op 'approved' schuift de bouwtekening met kroon op tafel. Alle vingers zakken.", sound: "hamer, geroezemoes, stilte op 'approved'" },
   { id: 21, from: "So nobody was", light: "inside", size: "medium close", dof: 12, cam: [C([601.2, 2.5, -8], [600, 1.5, 0], 42), C([600.6, 2.3, -7.2], [600, 1.5, 0], 42)],
     picture: "Opgeluchte gezichten. Op 'promoted' ploppen er medailles op alle drie.", sound: "drie belletjes, mars komt terug" },
-  { id: 22, from: "And the Vasa Today", light: "inside", size: "very wide", dof: 0, xfade: 8, cam: [C([754, 9, -74], [799, 18, -5], 46), C([758, 8, -69], [799, 18, -5], 46)],
+  { id: 22, from: "And the Vasa Today", light: "inside", size: "very wide", dof: 0, xfade: 8, cam: [C([744, 9, -88], [799, 19, -9], 46), C([748, 8, -82], [799, 19, -9], 46)],
     picture: "Het schip in volle glorie in de museumhal, kleine bezoekers ervoor.", sound: "warme mars, galm van een hal" },
   { id: 23, from: "where there is never", light: "inside", size: "medium", dof: 12, cam: [C([777.5, 2.8, -41], [782.2, 2.2, -29.5], 44), C([778, 2.6, -39.8], [782.2, 2, -29.5], 42)],
     picture: "Op 'never' niest een bezoeker. Alle anderen draaien geschrokken naar het schip.", sound: "nies, krakend hout, slotnoot" },
